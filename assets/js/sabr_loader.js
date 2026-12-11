@@ -18,6 +18,10 @@
 // on, so a new Invidious version doesn't keep serving cached library files.
 var assetVersion = new URL(import.meta.url).search;
 
+if (typeof window.structuredClone !== 'function') {
+  window.structuredClone = require('./structured-clone-polyfill.js');
+}
+
 Promise.all([
   // youtubei.js and bgutils-js are downloaded from npm at build time,
   // googlevideo is bundled with `npm run bundle-sabr`.

@@ -595,7 +595,7 @@
           language: stream.language,
           allowedByApplication: true,
           allowedByKeySystem: true,
-          decodingInfos: [],
+          decodingInfos: [{ supported: true }],
           disabledUntilTime: 0,
           primary: stream.primary,
           video: null
@@ -612,7 +612,7 @@
             language: audioStreams[i5].language,
             allowedByApplication: true,
             allowedByKeySystem: true,
-            decodingInfos: [],
+            decodingInfos: [{ supported: true }],
             disabledUntilTime: 0,
             primary: audioStreams[i5].primary
           });
